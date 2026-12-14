@@ -37,7 +37,7 @@ RupaRoute is a UI/UX design startup that creates simple, modern and user-friendl
 
 ### Desktop View
 
-
+![RupaRoute Desktop Screenshot](images/desktop.png)
 
 ## Live Website
 GitHub Pages:https://nandini-dev03.github.io/N230434-RupaRoute/
